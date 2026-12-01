@@ -1,376 +1,120 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Codex Baba Ji — Aviator Trends, Smart Strategies &amp; Real-time Updates</title>
-  <meta name="description" content="Get the latest Aviator game trends, smart strategies and real-time updates on Telegram. Join Codex Baba Ji — free to join, 18+ only." />
-  <meta name="theme-color" content="#07070c" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Codex Baba Ji — Aviator Trends &amp; Smart Strategies" />
-  <meta property="og:description" content="Latest Aviator game trends, smart strategies and real-time updates. Join on Telegram." />
-  <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-  <script>document.documentElement.classList.add('js');</script>
-  <script src="main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Codex Baba Ji · Telegram</title>
+<meta name="description" content="Join the Codex Baba Ji Telegram channel and stay connected!">
+<meta name="theme-color" content="#e8f3fc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1621" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Codex Baba Ji · Telegram">
+<meta property="og:description" content="Join our Telegram channel and stay connected!">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg1:#e8f3fc; --bg2:#f7fbfe;
+  --card:#fff; --text:#0f1b2a; --muted:#6b7b8c; --line:rgba(15,27,42,.07);
+  --shadow:0 1px 2px rgba(15,27,42,.04),0 24px 60px -24px rgba(30,110,170,.35);
+  --ring:rgba(42,171,238,.4);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg1:#0e1621; --bg2:#111b26;
+    --card:#17212b; --text:#f2f5f8; --muted:#8a9aab; --line:rgba(255,255,255,.06);
+    --shadow:0 24px 60px -24px rgba(0,0,0,.7);
+    --ring:rgba(42,171,238,.55);
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{
+  min-height:100vh;min-height:100dvh;
+  display:grid;place-items:center;
+  padding:max(20px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(70vmax 70vmax at 10% 0%,rgba(42,171,238,.16),transparent 60%),
+    radial-gradient(60vmax 60vmax at 100% 100%,rgba(42,171,238,.12),transparent 60%),
+    linear-gradient(180deg,var(--bg1),var(--bg2));
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+.card{
+  width:100%;max-width:400px;text-align:center;
+  background:var(--card);border:1px solid var(--line);border-radius:28px;
+  padding:44px 28px 32px;box-shadow:var(--shadow);
+  animation:rise .6s cubic-bezier(.2,.8,.2,1) both;
+}
+.avatar{
+  position:relative;width:96px;height:96px;margin:0 auto 20px;border-radius:50%;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,#5ac8fa,#2aabee 55%,#1c8fd0);
+  color:#fff;font-size:34px;font-weight:700;letter-spacing:.02em;
+  box-shadow:0 12px 26px -10px rgba(42,171,238,.75);
+}
+.avatar::after{
+  content:"";position:absolute;inset:-7px;border-radius:50%;
+  border:2px solid #2aabee;opacity:0;
+  animation:ring 2.8s ease-out 1s infinite;
+}
+h1{font-size:clamp(1.6rem,6.5vw,1.9rem);font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.handle{margin-top:6px;color:var(--muted);font-size:.95rem}
+.line{margin:18px auto 28px;max-width:28ch;font-size:1.05rem;line-height:1.5;text-wrap:balance}
+.btn{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;min-height:56px;padding:0 24px;border-radius:999px;
+  background:linear-gradient(180deg,#37b4f0,#229ed9);
+  color:#fff;font-size:1.08rem;font-weight:600;text-decoration:none;
+  box-shadow:0 12px 26px -12px rgba(34,158,217,.9),inset 0 1px 0 rgba(255,255,255,.25);
+  transition:transform .15s ease,filter .2s ease,box-shadow .2s ease;
+}
+.btn::before{
+  content:"";position:absolute;z-index:-1;top:0;left:-60%;width:40%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);
+  transform:skewX(-20deg);animation:shine 3.6s ease-in-out 1.2s infinite;
+}
+.btn svg{flex:none}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05);box-shadow:0 16px 30px -12px rgba(34,158,217,.95),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn:focus-visible{outline:3px solid var(--ring);outline-offset:3px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes ring{0%{opacity:.55;transform:scale(.92)}100%{opacity:0;transform:scale(1.28)}}
+@keyframes shine{0%{left:-60%}45%,100%{left:130%}}
+@media (max-width:420px){
+  .card{padding:36px 20px 24px;border-radius:24px}
+  .avatar{width:84px;height:84px;font-size:30px;margin-bottom:18px}
+  .line{margin:16px auto 24px}
+}
+@media (max-height:520px) and (orientation:landscape){
+  body{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom))}
+  .card{padding:20px 28px 20px}
+  .avatar{width:60px;height:60px;font-size:22px;margin-bottom:10px}
+  .avatar::after{inset:-5px}
+  h1{font-size:1.4rem}
+  .handle{margin-top:2px;font-size:.88rem}
+  .line{margin:10px auto 16px;font-size:1rem}
+  .btn{min-height:50px}
+}
+@media (prefers-reduced-motion:reduce){
+  .card,.avatar::after,.btn::before{animation:none}
+  .btn{transition:none}
+}
+</style>
 </head>
-<body class="loading">
-
-  <!-- ============ Preloader ============ -->
-  <div class="loader" aria-hidden="true">
-    <div class="loader-inner">
-      <div class="loader-mark">
-        <svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
-      </div>
-      <div class="loader-word">CODEX<span>BABA JI</span></div>
-      <div class="loader-bar"><span></span></div>
-    </div>
-  </div>
-
-  <!-- ============ Background layers ============ -->
-  <canvas id="stars" aria-hidden="true"></canvas>
-  <div class="aurora" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <div class="progress" aria-hidden="true"></div>
-
-  <!-- ============ Nav ============ -->
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a href="#top" class="logo" aria-label="Codex Baba Ji — home">
-        <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
-        <span class="logo-word">Codex<b>BabaJi</b></span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#strategy">Strategy</a>
-        <a href="#how">How to join</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn btn-tg btn-sm magnetic" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.83.85l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.37-8.47c.41-.36-.09-.56-.63-.2L5.78 13.24.8 11.68c-1.08-.34-1.1-1.08.23-1.6L20.5 2.57c.9-.33 1.69.21 1.4 1.73Z"/></svg>
-        <span>Join</span>
-      </a>
-    </div>
-  </header>
-
-  <main id="top">
-
-    <!-- ============ Hero ============ -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <a class="pill fade-up" style="--d:80ms" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-            <span class="dot"></span> Live on Telegram <span class="pill-handle">@codexbabaji</span>
-          </a>
-
-          <h1 class="hero-title">
-            <span class="line"><span style="--i:0">Aviator <em class="hot">trends.</em></span></span>
-            <span class="line"><span style="--i:1">Smart <em class="gold">strategies.</em></span></span>
-            <span class="line"><span style="--i:2"><em class="outline">Real-time</em> updates.</span></span>
-          </h1>
-
-          <p class="hero-sub fade-up" style="--d:650ms">
-            Get the latest Aviator game trends, smart strategies and real-time updates to enhance your gameplay experience — delivered straight to your Telegram.
-          </p>
-
-          <div class="hero-ctas fade-up" style="--d:800ms" id="heroCta">
-            <a class="btn btn-tg btn-lg magnetic pulse" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.83.85l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.37-8.47c.41-.36-.09-.56-.63-.2L5.78 13.24.8 11.68c-1.08-.34-1.1-1.08.23-1.6L20.5 2.57c.9-.33 1.69.21 1.4 1.73Z"/></svg>
-              Join on Telegram
-              <span class="arrow" aria-hidden="true">→</span>
-            </a>
-            <a class="btn btn-ghost btn-lg" href="#features">See what you get</a>
-          </div>
-
-          <ul class="hero-trust fade-up" style="--d:950ms">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free to join</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Instant Telegram alerts</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>18+ only</li>
-          </ul>
-        </div>
-
-        <div class="hero-visual fade-up" style="--d:450ms">
-          <div class="float-chip c1"><span>🔔</span> Instant alerts</div>
-          <div class="float-chip c2"><span>🎯</span> Cash-out tips</div>
-          <div class="float-chip c3"><span>📊</span> Trend reads</div>
-
-          <div class="flight-card" id="flightCard">
-            <div class="flight-top">
-              <span class="live"><span class="dot"></span> Demo flight</span>
-              <span class="target-chip">Auto cash-out <b id="targetVal">2.00x</b></span>
-            </div>
-            <div class="flight-screen">
-              <canvas id="flight" aria-label="Animated flight curve demo" role="img"></canvas>
-              <div class="hud wait" id="hud">
-                <div class="hud-label" id="hudLabel">Next flight in</div>
-                <div class="hud-mult" id="hudMult">2.6s</div>
-                <div class="hud-bar"><span id="hudBar"></span></div>
-              </div>
-              <div class="cash-pill" id="cashPill"></div>
-            </div>
-            <div class="flight-history">
-              <span class="fh-label">Demo rounds</span>
-              <div class="fh-chips" id="history"></div>
-            </div>
-          </div>
-          <p class="flight-note">Illustrative animation — not live game data or predictions.</p>
-        </div>
-      </div>
-      <a href="#features" class="scroll-cue" aria-label="Scroll to features"><span></span></a>
-    </section>
-
-    <!-- ============ Marquee bands ============ -->
-    <section class="bands" aria-hidden="true">
-      <div class="band b">
-        <div class="track">
-          <span>Aviator Trends</span><i>✦</i><span>Smart Strategies</span><i>✦</i><span>Real-time Updates</span><i>✦</i><span>Bankroll Tips</span><i>✦</i><span>@codexbabaji</span><i>✦</i>
-        </div>
-      </div>
-      <div class="band a">
-        <div class="track">
-          <span>Aviator Trends</span><i>✦</i><span>Smart Strategies</span><i>✦</i><span>Real-time Updates</span><i>✦</i><span>Bankroll Tips</span><i>✦</i><span>Join @codexbabaji</span><i>✦</i>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Features ============ -->
-    <section class="section" id="features">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">What you get</span>
-          <h2>Everything to play <em class="hot">smarter</em>, in one channel.</h2>
-          <p>No noise, no fake promises — just clear trend reads, practical strategies and updates the moment they drop.</p>
-        </div>
-
-        <div class="features">
-          <div data-reveal style="--d:0ms">
-            <article class="card">
-              <span class="card-n">01</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-              <h3>Trend breakdowns</h3>
-              <p>Recent round history and trend reads, broken down in simple language so you know what you're looking at.</p>
-            </article>
-          </div>
-          <div data-reveal style="--d:90ms">
-            <article class="card">
-              <span class="card-n">02</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
-              <h3>Smart strategies</h3>
-              <p>Practical approaches like auto cash-out targets, split bets and session limits — explained step by step.</p>
-            </article>
-          </div>
-          <div data-reveal style="--d:180ms">
-            <article class="card">
-              <span class="card-n">03</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-              <h3>Real-time updates</h3>
-              <p>Instant posts on Telegram the moment there's something new. Turn on notifications and you're set.</p>
-            </article>
-          </div>
-          <div data-reveal style="--d:0ms">
-            <article class="card">
-              <span class="card-n">04</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
-              <h3>Bankroll management</h3>
-              <p>Simple budgeting rules that keep you in control — know when to play and, more importantly, when to stop.</p>
-            </article>
-          </div>
-          <div data-reveal style="--d:90ms">
-            <article class="card">
-              <span class="card-n">05</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-              <h3>Beginner guides</h3>
-              <p>New to Aviator? Start from the basics — rounds, multipliers, cash-out and auto-play, without the jargon.</p>
-            </article>
-          </div>
-          <div data-reveal style="--d:180ms">
-            <article class="card">
-              <span class="card-n">06</span>
-              <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-              <h3>Straight talk</h3>
-              <p>Honest takes, no "100% sure-shot" hype. Clear tips you can actually use, straight from Codex Baba Ji.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Strategy ============ -->
-    <section class="section strategy" id="strategy">
-      <div class="wrap strategy-grid">
-        <div class="strategy-copy" data-reveal>
-          <span class="eyebrow">Smart play</span>
-          <h2>Play it <em class="gold">the Codex way.</em></h2>
-          <p>Every round is random — so the real edge isn't guessing, it's discipline. These four rules come first in every strategy we share.</p>
-          <div class="golden">
-            <span class="g-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span>
-            <div>
-              <b>Golden rule</b>
-              <p>Only play with money you can afford to lose.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline" data-reveal>
-          <span class="tl-fill" aria-hidden="true"></span>
-          <div class="rule">
-            <span class="num">01</span>
-            <h3>Set a session budget</h3>
-            <p>Decide your amount before you start — and never top up mid-session.</p>
-          </div>
-          <div class="rule">
-            <span class="num">02</span>
-            <h3>Use auto cash-out</h3>
-            <p>Lock a target multiplier before the round begins and let it work. Emotions out, plan in.</p>
-          </div>
-          <div class="rule">
-            <span class="num">03</span>
-            <h3>Never chase losses</h3>
-            <p>Each round is independent. A losing streak doesn't mean a big one is "due".</p>
-          </div>
-          <div class="rule">
-            <span class="num">04</span>
-            <h3>Know when to stop</h3>
-            <p>Hit your limit — win or lose — and step away. The next session will still be there.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ How to join ============ -->
-    <section class="section" id="how">
-      <div class="wrap join-grid">
-        <div>
-          <div class="section-head left" data-reveal>
-            <span class="eyebrow">How to join</span>
-            <h2>Three taps. <em class="tg">You're in.</em></h2>
-          </div>
-          <ol class="steps">
-            <li data-reveal style="--d:0ms">
-              <span class="step-n">1</span>
-              <div><h3>Tap "Join on Telegram"</h3><p>Opens the Codex Baba Ji channel right inside your Telegram app.</p></div>
-            </li>
-            <li data-reveal style="--d:100ms">
-              <span class="step-n">2</span>
-              <div><h3>Hit Join</h3><p>Join @codexbabaji — it's free and takes a second.</p></div>
-            </li>
-            <li data-reveal style="--d:200ms">
-              <span class="step-n">3</span>
-              <div><h3>Turn on notifications 🔔</h3><p>So every trend update and real-time alert reaches you instantly.</p></div>
-            </li>
-          </ol>
-          <div data-reveal style="--d:280ms">
-            <a class="btn btn-tg btn-lg magnetic" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.83.85l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.37-8.47c.41-.36-.09-.56-.63-.2L5.78 13.24.8 11.68c-1.08-.34-1.1-1.08.23-1.6L20.5 2.57c.9-.33 1.69.21 1.4 1.73Z"/></svg>
-              Join @codexbabaji
-            </a>
-          </div>
-        </div>
-
-        <div class="phone-wrap" data-reveal style="--d:150ms">
-          <div class="phone">
-            <div class="phone-notch"></div>
-            <div class="phone-screen">
-              <div class="tg-head">
-                <span class="tg-back" aria-hidden="true">‹</span>
-                <span class="tg-ava"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
-                <div><b>Codex Baba Ji</b><small>public channel</small></div>
-              </div>
-              <div class="tg-body" id="chat" aria-label="Example channel posts"></div>
-              <div class="tg-join">JOIN</div>
-            </div>
-          </div>
-          <span class="phone-caption">Illustrative preview</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section" id="faq">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <span class="eyebrow">FAQ</span>
-          <h2>Questions? <em class="hot">Sorted.</em></h2>
-        </div>
-        <div class="faq" data-reveal>
-          <div class="faq-item">
-            <button class="faq-q" aria-expanded="false">Is it free to join?<span class="faq-ico" aria-hidden="true"></span></button>
-            <div class="faq-a"><div><p>Yes. Joining a public Telegram channel is free — open the link and tap Join.</p></div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" aria-expanded="false">Do you guarantee wins?<span class="faq-ico" aria-hidden="true"></span></button>
-            <div class="faq-a"><div><p>No — and nobody honestly can. Every Aviator round is random. We share trends, strategies and updates to help you play smarter and more disciplined, not guaranteed results.</p></div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" aria-expanded="false">How do I get real-time updates?<span class="faq-ico" aria-hidden="true"></span></button>
-            <div class="faq-a"><div><p>Join the channel and turn on notifications for it in Telegram. Every new post will reach you instantly.</p></div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" aria-expanded="false">Who is this for?<span class="faq-ico" aria-hidden="true"></span></button>
-            <div class="faq-a"><div><p>Adults (18+) who play Aviator where it's legal in their region and want clear updates and smarter playing habits.</p></div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-q" aria-expanded="false">Is this the official Aviator channel?<span class="faq-ico" aria-hidden="true"></span></button>
-            <div class="faq-a"><div><p>No. Codex Baba Ji is an independent community and is not affiliated with Spribe or any gaming operator.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ Final CTA ============ -->
-    <section class="section cta-section" id="join">
-      <div class="wrap">
-        <div class="cta-card" data-reveal>
-          <div class="paper-planes" aria-hidden="true">
-            <svg class="pp p1" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
-            <svg class="pp p2" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
-            <svg class="pp p3" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
-          </div>
-          <span class="eyebrow center">Don't miss the next update</span>
-          <h2>Ready to <em class="hot">fly smarter?</em></h2>
-          <p>Join Codex Baba Ji on Telegram for the latest Aviator trends, smart strategies and real-time updates.</p>
-          <div class="cta-row">
-            <a class="btn btn-tg btn-xl magnetic pulse" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.83.85l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.37-8.47c.41-.36-.09-.56-.63-.2L5.78 13.24.8 11.68c-1.08-.34-1.1-1.08.23-1.6L20.5 2.57c.9-.33 1.69.21 1.4 1.73Z"/></svg>
-              Join on Telegram
-            </a>
-            <button class="copy-link" type="button" data-copy="https://t.me/codexbabaji">
-              <span class="copy-url">t.me/codexbabaji</span>
-              <span class="copy-label">Copy link</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ Footer ============ -->
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-top">
-        <a href="#top" class="logo" aria-label="Back to top">
-          <span class="logo-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg></span>
-          <span class="logo-word">Codex<b>BabaJi</b></span>
-        </a>
-        <a class="footer-tg" href="https://t.me/codexbabaji" target="_blank" rel="noopener">t.me/codexbabaji ↗</a>
-      </div>
-      <div class="disclaimer">
-        <span class="age">18+</span>
-        <p><b>Play responsibly.</b> Aviator is a game of chance that involves real-money risk. No strategy, trend or update can guarantee a win — only play with money you can afford to lose, and only where online gaming is legal in your region. Codex Baba Ji is an independent community and is not affiliated with Spribe or any gaming operator.</p>
-      </div>
-      <p class="copy">© <span data-year>2026</span> Codex Baba Ji. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <!-- ============ Mobile sticky CTA ============ -->
-  <a class="sticky-cta btn btn-tg" href="https://t.me/codexbabaji" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.6 19.8c-.25 1.1-.9 1.37-1.83.85l-5.05-3.72-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.15 9.37-8.47c.41-.36-.09-.56-.63-.2L5.78 13.24.8 11.68c-1.08-.34-1.1-1.08.23-1.6L20.5 2.57c.9-.33 1.69.21 1.4 1.73Z"/></svg>
-    Join @codexbabaji on Telegram
+<body>
+<main class="card">
+  <div class="avatar" aria-hidden="true">CB</div>
+  <h1>Codex Baba Ji</h1>
+  <p class="handle">@codexbabaji</p>
+  <p class="line">Join our Telegram channel and stay connected!</p>
+  <a class="btn" href="https://t.me/codexbabaji" rel="noopener">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.6 3.2 2.8 10.5c-1 .4-.9 1.8.1 2.1l4.8 1.5 1.8 5.7c.3.8 1.3 1 1.9.4l2.7-2.6 4.9 3.6c.7.5 1.7.1 1.9-.7l3.1-15.2c.2-1.1-.9-2-2-1.6Z"/><path fill="none" stroke="#229ed9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M7.7 14.1 17.6 7.6l-7.1 7.2-.6 4.9"/></svg>
+    Join Telegram
   </a>
+</main>
 </body>
 </html>

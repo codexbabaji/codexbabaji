@@ -1,33 +1,30 @@
-# Codex Baba Ji — landing page
+# Codex Baba Ji: simple Telegram page
 
-Static landing page for the Telegram channel https://t.me/codexbabaji.
-No build step and no dependencies: just HTML, CSS and JS.
+A one-screen page with the channel name, one line of text and a blue **Join Telegram** button that opens https://t.me/codexbabaji.
+
+There is no JavaScript, no web fonts and no build step. The whole page is one `index.html` of about 6 KB, plus `favicon.svg`.
+It follows the phone's light or dark mode automatically.
 
 ```
-index.html        page markup and copy
-styles.css        all styling and CSS animations
-main.js           flight-curve canvas, starfield, scroll effects, chat preview, FAQ
-assets/favicon.svg
+index.html     the page, with its CSS inside
+favicon.svg    browser tab icon
+vercel.json    Vercel settings
+.vercelignore  keeps the .md files off the live site
 ```
+
+## Change things
+
+All of these are in `index.html`:
+
+- **Telegram link:** search for `https://t.me/codexbabaji`. For a private invite link, paste the `https://t.me/+XXXX` link there instead.
+- **Channel name:** the text inside `<h1>`.
+- **Avatar letters:** `CB` inside `<div class="avatar">`.
+- **Handle under the name:** `@codexbabaji` inside `<p class="handle">`.
 
 ## Run locally
 
 ```bash
-cd codexbabaji-landing
-python3 -m http.server 5178
-# open http://localhost:5178
+cd codexbabaji-simple
+python3 -m http.server 5179
+# open http://localhost:5179
 ```
-
-## Deploy
-
-Upload the whole folder to any static host: Netlify (drag and drop), Vercel, Cloudflare Pages, GitHub Pages or plain nginx.
-
-## Editing
-
-- Telegram link: search for `t.me/codexbabaji` in `index.html`.
-- Hero flight demo settings: `RATE`, `WAIT`, `END` and `TARGETS` in `initFlight()` in `main.js`.
-- Chat preview messages: `msgs` in `initChat()` in `main.js`.
-- Colours: CSS variables at the top of `styles.css`.
-
-The flight card is a decorative demo. It is labelled "not live game data", so keep that label if you change it.
-Visitors who turn on "reduce motion" get a still version of every animation.
